@@ -1,0 +1,5 @@
+site_name: Gas Detection and Alarm Interlocks
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
